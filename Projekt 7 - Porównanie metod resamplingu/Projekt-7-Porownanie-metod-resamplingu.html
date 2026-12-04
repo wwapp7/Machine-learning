@@ -3130,10 +3130,11 @@ text-align: center;
 h4 {
 text-align: right;
 }
-* {
-scrollbar-color: color-mix(in srgb, var(--text-color) 40%, transparent)
-var(--page-background);
-scrollbar-width: thin;
+:root, body, * {
+scrollbar-color:
+color-mix(in srgb, var(--text-color) 40%, transparent)
+var(--page-background) !important;
+scrollbar-width: thin !important;
 }
 ::-webkit-scrollbar {
 width: 10px;
@@ -3143,7 +3144,8 @@ height: 10px;
 background: var(--page-background);
 }
 ::-webkit-scrollbar-thumb {
-background-color: color-mix(in srgb, var(--text-color) 40%, transparent);
+background-color:
+color-mix(in srgb, var(--text-color) 40%, transparent);
 border-radius: 5px;
 border: 2px solid var(--page-background);
 }
